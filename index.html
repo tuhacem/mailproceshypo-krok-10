@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="cs" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office" style="background-color:#FFFFFF !important; color-scheme:only light;">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="x-apple-disable-message-reformatting">
+  <meta name="color-scheme" content="light">
+  <meta name="supported-color-schemes" content="light">
+  <title>FairLife – Krok 10: Čerpáme peníze z banky</title>
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+  <!--[if mso]>
+  <noscript>
+    <xml>
+      <o:OfficeDocumentSettings>
+        <o:PixelsPerInch>96</o:PixelsPerInch>
+      </o:OfficeDocumentSettings>
+    </xml>
+  </noscript>
+  <![endif]-->
+  <style>
+    @import url('https://api.fontshare.com/v2/css?f[]=general-sans@400,600,700&display=swap');
+
+    :root { color-scheme: only light; }
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #FFFFFF;
+      font-family: 'General Sans', 'Helvetica Neue', Arial, sans-serif;
+      -webkit-text-size-adjust: 100%;
+      -ms-text-size-adjust: 100%;
+    }
+
+    table {
+      border-collapse: collapse;
+      mso-table-lspace: 0pt;
+      mso-table-rspace: 0pt;
+    }
+
+    img {
+      border: 0;
+      height: auto;
+      line-height: 100%;
+      outline: none;
+      text-decoration: none;
+      -ms-interpolation-mode: bicubic;
+    }
+
+    @media only screen and (max-width: 620px) {
+      .email-wrapper { width: 100% !important; }
+      .mobile-padding { padding-left: 0px !important; padding-right: 0px !important; }
+      .team-col { display: block !important; width: 100% !important; padding-right: 0 !important; padding-left: 0 !important; padding-bottom: 24px !important; }
+      .team-col-last { padding-bottom: 0 !important; }
+      .sec-pad { padding-left: 24px !important; padding-right: 24px !important; }
+      .arrow-cell { display: none !important; }
+    }
+  </style>
+</head>
+<body class="body email-body" style="margin:0; padding:0; background-color:#FFFFFF !important; background-image:url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADb/2wBDAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQH/2wBDAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQH/wAARCAABAAEDASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAAAAr/xAAUEAEAAAAAAAAAAAAAAAAAAAAA/8QAFAEBAAAAAAAAAAAAAAAAAAAAAP/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/AL+AAf/Z); background-repeat:repeat; color-scheme:only light;">
+
+<!-- Outer wrapper -->
+<table class="outer-wrap" role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#FFFFFF" style="background-color:#FFFFFF !important; background-image:url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADb/2wBDAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQH/2wBDAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQH/wAARCAABAAEDASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAAAAr/xAAUEAEAAAAAAAAAAAAAAAAAAAAA/8QAFAEBAAAAAAAAAAAAAAAAAAAAAP/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/AL+AAf/Z); background-repeat:repeat;">
+  <tr>
+    <td class="mobile-padding" align="center" bgcolor="#FFFFFF" style="padding: 32px 8px; background-color:#FFFFFF !important; background-image:url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADb/2wBDAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQH/2wBDAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQH/wAARCAABAAEDASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAAAAr/xAAUEAEAAAAAAAAAAAAAAAAAAAAA/8QAFAEBAAAAAAAAAAAAAAAAAAAAAP/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/AL+AAf/Z); background-repeat:repeat;">
+
+      <!-- Email container -->
+      <table class="email-wrapper" role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" bgcolor="#FFFFFF" style="max-width:600px; width:100%; background-color:#FFFFFF !important;">
+
+        <!-- HEADER -->
+        <tr>
+          <td class="sec-pad bg-white" bgcolor="#FFFFFF" style="background-color:#FFFFFF !important; background-image:url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADb/2wBDAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQH/2wBDAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQH/wAARCAABAAEDASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAAAAr/xAAUEAEAAAAAAAAAAAAAAAAAAAAA/8QAFAEBAAAAAAAAAAAAAAAAAAAAAP/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/AL+AAf/Z); background-repeat:repeat; padding:28px 24px 28px 24px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td style="vertical-align:middle;">
+                  <img src="https://raw.githubusercontent.com/tuhacem/mailproceshypo/main/fairlife_logo_barevn%C3%A9_rgb_900px_w_72ppi.png" alt="FairLife" width="160" class="fairlife-logo" style="display:block; height:auto; max-width:160px;">
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- INTRO -->
+        <tr>
+          <td class="sec-pad bg-white" bgcolor="#FFFFFF" style="background-color:#FFFFFF !important; background-image:url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADb/2wBDAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQH/2wBDAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQH/wAARCAABAAEDASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAAAAr/xAAUEAEAAAAAAAAAAAAAAAAAAAAA/8QAFAEBAAAAAAAAAAAAAAAAAAAAAP/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/AL+AAf/Z); background-repeat:repeat; padding:36px 24px 0 24px;">
+            <h1 style="font-family:'General Sans','Helvetica Neue',Arial,sans-serif; font-size:24px; font-weight:700; color:#12456B; margin:0 0 14px 0; line-height:1.3; letter-spacing:-0.3px;">Vážený pane/paní [JMÉNO],</h1>
+            <p style="font-family:'General Sans','Helvetica Neue',Arial,sans-serif; font-size:17px; font-weight:500; color:#12456B; margin:0; line-height:1.75; letter-spacing:-0.1px;">Vaše hypotéka se posunula do dalšího kroku. Níže najdete detail aktuálního kroku a přehled toho, co vás ještě čeká.</p>
+          </td>
+        </tr>
+
+        <!-- PROCES -->
+        <tr>
+          <td class="sec-pad bg-white" bgcolor="#FFFFFF" style="background-color:#FFFFFF !important; background-image:url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADb/2wBDAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQH/2wBDAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQH/wAARCAABAAEDASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAAAAr/xAAUEAEAAAAAAAAAAAAAAAAAAAAA/8QAFAEBAAAAAAAAAAAAAAAAAAAAAP/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/AL+AAf/Z); background-repeat:repeat; padding: 48px 24px 48px 24px;">
+            <h2 style="font-family:'General Sans','Helvetica Neue',Arial,sans-serif; font-size:22px; font-weight:700; color:#12456B; margin:0 0 28px 0; letter-spacing:-0.3px; line-height:1.2;">Aktuální krok a co vás ještě čeká</h2>
+
+            <!-- TIMELINE STEPS -->
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+
+              <tr>
+                <td width="36" style="padding:0; vertical-align:top; background-image:linear-gradient(to right, transparent 16px, #12456B 16px, #12456B 20px, transparent 20px); background-position:0 23px; background-size:100% calc(100% - 23px); background-repeat:no-repeat;"><img src="https://raw.githubusercontent.com/tuhacem/mailproceshypo/main/circle_step_navy.png" width="22" height="22" alt="" style="display:block; margin-left:7px; margin-top:0;"></td>
+                <td style="padding:0 0 0 16px; vertical-align:top;"><p style="font-family:'General Sans','Helvetica Neue',Arial,sans-serif; font-size:16px; font-weight:600; color:#12456B; margin:0 0 6px 0;">10. Čerpáme peníze z banky</p><p style="font-family:'General Sans','Helvetica Neue',Arial,sans-serif; font-size:15px; font-weight:400; color:#12456B; margin:0; line-height:1.7;">Koordinujeme splnění všech podmínek čerpání — zajištění zápisu zástavního práva na katastru, sjednání pojištění nemovitosti a doložení dalších požadavků banky. Hlídáme termíny a komunikujeme se všemi stranami, aby uvolnění prostředků proběhlo hladce a včas.</p></td>
+              </tr>
+
+              <tr>
+                <td width="36" style="padding:20px 0 20px 0; vertical-align:top; background-image:repeating-linear-gradient(to bottom, transparent 0, transparent 5px, #12456B 5px, #12456B 10px); background-size:4px calc(100% - 3px); background-position:16px 0; background-repeat:no-repeat;"></td>
+                <td style="padding:20px 0 20px 16px; vertical-align:middle;"><p style="font-family:'General Sans','Helvetica Neue',Arial,sans-serif; font-size:13px; font-weight:400; color:#4A6785; margin:0; font-style:italic;">do 31. ledna následujícího roku</p></td>
+              </tr>
+
+              <tr>
+                <td width="36" style="padding:0; vertical-align:top;"><img src="https://raw.githubusercontent.com/tuhacem/mailproceshypo/main/circle_step_navy.png" width="22" height="22" alt="" style="display:block; margin-left:7px; margin-top:0;"></td>
+                <td style="padding:0 0 0 16px; vertical-align:top;"><p style="font-family:'General Sans','Helvetica Neue',Arial,sans-serif; font-size:16px; font-weight:600; color:#12456B; margin:0;">11. Přihlásíte se k dani z nemovitých věcí</p></td>
+              </tr>
+
+            </table>
+          </td>
+        </tr>
+
+        <!-- ZÁVĚR + PODPIS -->
+        <tr>
+          <td class="bg-white" bgcolor="#FFFFFF" style="background-color:#FFFFFF !important; padding:32px 24px 48px 24px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+
+              <tr>
+                <td class="sec-pad bg-white" bgcolor="#FFFFFF" style="background-color:#FFFFFF !important; background-image:url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADb/2wBDAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQH/2wBDAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQH/wAARCAABAAEDASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAAAAr/xAAUEAEAAAAAAAAAAAAAAAAAAAAA/8QAFAEBAAAAAAAAAAAAAAAAAAAAAP/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/AL+AAf/Z); background-repeat:repeat; padding:0 0 40px 0;">
+                  <p style="font-family:'General Sans','Helvetica Neue',Arial,sans-serif; font-size:17px; font-weight:500; color:#12456B; margin:0; line-height:1.75; letter-spacing:-0.1px;">Přeji hezký den,</p>
+                </td>
+              </tr>
+
+              <!-- Podpis -->
+              <tr>
+                <td align="center" style="padding: 20px 24px 40px 24px;">
+                  <table class="email-signature" cellpadding="0" cellspacing="0" border="0" style="font-family: 'Open Sans', Arial, sans-serif;width: 475px;margin-left: auto;margin-right: auto;border-collapse: collapse;">
+                      <!-- David: single row, no rowspan -->
+                      <tr>
+                          <td style="text-align: left;vertical-align: top;padding-bottom: 0;">
+                              <table cellpadding="0" cellspacing="0" border="0" style="width: 100%;">
+                                  <!-- Name -->
+                                  <tr>
+                                      <td style="text-align: left;vertical-align: bottom;padding-bottom: 0;">
+                                          <span style="font-size: 24px;font-weight: 300;color: #2CB6CD;">DAVID</span><span style="font-size: 24px;font-weight: 700;color: #12456B;"> ZÁBRANSKÝ</span>
+                                      </td>
+                                  </tr>
+                                  <!-- Subtitle -->
+                                  <tr>
+                                      <td style="text-align: left;vertical-align: top;padding-top: 2px;">
+                                          <span style="color: #12456B;font-size: 12px;font-weight: 400;">Investice, hypotéky a pojištění</span>
+                                      </td>
+                                  </tr>
+                                  <!-- Contacts -->
+                                  <tr>
+                                      <td style="text-align: left;vertical-align: top;">
+                                          <table style="margin-top: 12px;" cellpadding="0" cellspacing="0" border="0">
+                                              <tr>
+                                                  <td style="vertical-align: middle;"><img src="https://tparizek.github.io/fairlife-email-signature-assets/icons/phone.png" alt="phone" width="20" height="20" style="width: 20px;height: 20px;vertical-align: middle;display: block;border: 0;outline: none;text-decoration: none;"></td>
+                                                  <td style="vertical-align: middle;"><span style="color: #12456B;margin-left: 10px;font-size: 12px;font-weight: 400;">tel: +420 607 761 671</span></td>
+                                              </tr>
+                                              <tr>
+                                                  <td style="vertical-align: top;padding-top: 3px;"><img src="https://tparizek.github.io/fairlife-email-signature-assets/icons/email.png" alt="email" width="20" height="20" style="width: 20px;height: 20px;vertical-align: middle;display: block;border: 0;outline: none;text-decoration: none;"></td>
+                                                  <td style="vertical-align: top;padding-top: 3px;"><span style="color: #12456B;margin-left: 10px;font-size: 12px;font-weight: 400;">kanceláře: Scott.Weber, vchod C, 7.patro<br />Vinohradská 2828/151 (<a style="color: #12456B;" href="https://maps.app.goo.gl/VcRsZheSptTonQ187">mapa</a>)<br />130 00 Praha 3</span></td>
+                                              </tr>
+                                              <tr>
+                                                  <td style="vertical-align: top;padding-top: 3px;"><img src="https://tparizek.github.io/fairlife-email-signature-assets/icons/web.png" alt="website" width="20" height="20" style="width: 20px;height: 20px;vertical-align: middle;display: block;border: 0;outline: none;text-decoration: none;"></td>
+                                                  <td style="vertical-align: top;padding-top: 3px;">
+                                                      <span style="margin-bottom: 2px;color: #12456B;margin-left: 10px;font-size: 12px;font-weight: 400;"><a href="https://www.davidzabransky.com/" style="color: #12456B;">www.davidzabransky.com</a></span><br />
+                                                      <span style="margin-top: 2px;color: #12456B;margin-left: 10px;font-size: 12px;font-weight: 400;"><a href="https://www.fair-life.cz/" style="color: #12456B;">www.fair-life.cz</a></span>
+                                                  </td>
+                                              </tr>
+                                          </table>
+                                      </td>
+                                  </tr>
+                              </table>
+                          </td>
+                          <td style="text-align: right;vertical-align: top;width: 135px;padding-top: 12px;">
+                              <img src="https://wsrv.nl/?url=raw.githubusercontent.com/tuhacem/podpisy/main/images/people/david.jpg&cx=0&cy=190&cw=4000&ch=4000&precrop&fit=cover&w=270&h=270&mask=circle&output=png&q=90" alt="DAVID ZÁBRANSKÝ" width="135" height="135" style="width:135px;height:135px;display:block;border:0;outline:none;text-decoration:none;">
+                          </td>
+                      </tr>
+                      <!-- Row 2: social icons + logo -->
+                      <tr>
+                          <td style="vertical-align: middle;padding-top: 8px;">
+                              <table cellpadding="0" cellspacing="0" border="0"><tr>
+                                  <td style="padding-right: 5px;"><a href="https://www.linkedin.com/in/davidzabransky"><img src="https://tparizek.github.io/fairlife-email-signature-assets/icons/linkedin.png" alt="LinkedIn" width="25" height="25" style="width: 25px;height: 25px;display: block;border: 0;outline: none;text-decoration: none;"></a></td>
+                                  <td style="padding-right: 5px;"><a href="https://www.instagram.com/fairlifecz?igsh=MWR3bGRlZ29qZnJtdQ%3D%3D&utm_source=qr"><img src="https://tparizek.github.io/fairlife-email-signature-assets/icons/instagram.png" alt="Instagram" width="25" height="25" style="width: 25px;height: 25px;display: block;border: 0;outline: none;text-decoration: none;"></a></td>
+                                  <td><a href="https://www.facebook.com/profile.php?id=100054612242919"><img src="https://tparizek.github.io/fairlife-email-signature-assets/icons/facebook.png" alt="Facebook" width="25" height="25" style="width: 25px;height: 25px;display: block;border: 0;outline: none;text-decoration: none;"></a></td>
+                              </tr></table>
+                          </td>
+                          <td style="text-align: right;vertical-align: middle;width: 135px;padding-top: 8px;">
+                              <a href="https://fair-life.cz/"><img width="135" height="62" style="width: 135px;height: 62px;display: block;border: 0;outline: none;text-decoration: none;" src="https://raw.githubusercontent.com/tuhacem/podpisy/main/images/fairlife_logo.png" alt="FairLife Logo"></a>
+                          </td>
+                      </tr>
+
+                      <!-- Separator -->
+                      <tr>
+                          <td colspan="2" style="padding-top: 6px;border-top: 1px solid #E6EEF4;"></td>
+                      </tr>
+
+                      <!-- Ondřej + Marek vedle sebe -->
+                      <tr>
+                          <td colspan="2" style="padding-top: 0;padding-bottom: 6px;">
+                              <table cellpadding="0" cellspacing="0" border="0" style="width: 100%;">
+                                  <tr>
+
+                                      <!-- ONDŘEJ LACINA -->
+                                      <td style="vertical-align: top;width: 237px;padding-right: 16px;">
+                                          <table cellpadding="0" cellspacing="0" border="0" style="width: 100%;">
+                                              <tr>
+                                                  <td style="vertical-align: top;padding-top: 6px;padding-bottom: 6px;">
+                                                      <span style="font-size: 17px;line-height: 21px;font-weight: 300;color: #2CB6CD;">ONDŘEJ</span><span style="font-size: 17px;line-height: 21px;font-weight: 700;color: #12456B;"> LACINA</span><br />
+                                                      <span style="color: #12456B;font-size: 12px;font-weight: 400;margin-top: 2px;">Specialista senior</span>
+                                                      <table cellpadding="0" cellspacing="0" border="0" style="margin-top: 10px;">
+                                                          <tr>
+                                                              <td style="vertical-align: middle;"><img src="https://tparizek.github.io/fairlife-email-signature-assets/icons/phone.png" alt="phone" width="18" height="18" style="width: 18px;height: 18px;vertical-align: middle;display: block;border: 0;outline: none;text-decoration: none;"></td>
+                                                              <td style="vertical-align: middle;"><span style="color: #12456B;margin-left: 10px;font-size: 12px;font-weight: 400;white-space: nowrap;">tel: +420 705 509 137</span></td>
+                                                          </tr>
+                                                      </table>
+                                                  </td>
+                                                  <td style="vertical-align: top;text-align: right;width: 80px;padding-top: 12px;padding-left: 14px;">
+                                                      <img src="https://wsrv.nl/?url=raw.githubusercontent.com/tuhacem/podpisy/main/images/people/ondrej.jpg&cx=0&cy=340&cw=4000&ch=4000&precrop&fit=cover&w=160&h=160&mask=circle&output=png&q=90" alt="ONDŘEJ LACINA" width="80" height="80" style="width:80px;height:80px;display:block;margin-left:auto;border:0;outline:none;text-decoration:none;">
+                                                  </td>
+                                              </tr>
+                                          </table>
+                                      </td>
+
+                                      <!-- Svislý oddělovač -->
+                                      <td style="width: 1px;border-left: 1px solid #E6EEF4;padding: 0;"></td>
+
+                                      <!-- MAREK TUHÁČEK -->
+                                      <td style="vertical-align: top;width: 237px;padding-left: 0;">
+                                          <table cellpadding="0" cellspacing="0" border="0" style="width: 100%;">
+                                              <tr>
+                                                  <td style="vertical-align: top;padding-top: 6px;padding-left: 16px;padding-bottom: 6px;">
+                                                      <span style="font-size: 17px;line-height: 21px;white-space: nowrap;"><span style="font-weight: 300;color: #2CB6CD;">MAREK</span>&nbsp;<span style="font-weight: 700;color: #12456B;">TUHÁČEK</span></span><br />
+                                                      <span style="color: #12456B;font-size: 12px;font-weight: 400;margin-top: 2px;">Specialista junior</span>
+                                                      <table cellpadding="0" cellspacing="0" border="0" style="margin-top: 10px;">
+                                                          <tr>
+                                                              <td style="vertical-align: middle;"><img src="https://tparizek.github.io/fairlife-email-signature-assets/icons/phone.png" alt="phone" width="18" height="18" style="width: 18px;height: 18px;vertical-align: middle;display: block;border: 0;outline: none;text-decoration: none;"></td>
+                                                              <td style="vertical-align: middle;"><span style="color: #12456B;margin-left: 10px;font-size: 12px;font-weight: 400;white-space: nowrap;">tel: +420 604 482 961</span></td>
+                                                          </tr>
+                                                      </table>
+                                                  </td>
+                                                  <td style="vertical-align: top;text-align: right;width: 80px;padding-top: 12px;padding-left: 14px;">
+                                                      <img src="https://wsrv.nl/?url=raw.githubusercontent.com/tuhacem/podpisy/main/images/people/marek.jpg&cx=0&cy=334&cw=4000&ch=3500&precrop&fit=cover&w=160&h=160&mask=circle&output=png&q=90" alt="MAREK TUHÁČEK" width="80" height="80" style="width:80px;height:80px;display:block;margin-left:auto;border:0;outline:none;text-decoration:none;">
+                                                  </td>
+                                              </tr>
+                                          </table>
+                                      </td>
+
+                                  </tr>
+                              </table>
+                          </td>
+                      </tr>
+                  </table>
+                  </table>
+                </td>
+              </tr>
+
+            </table>
+          </td>
+        </tr>
+
+      </table>
+      <!-- /Email container -->
+
+    </td>
+  </tr>
+</table>
+
+</body>
+</html>
